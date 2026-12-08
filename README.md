@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-Then visit the local URL Vite prints. For a fresh production build run `npm run build`; publish the contents of `dist/`. A secure context (HTTPS or localhost) is required for camera permission. Camera access is opt in. If declined, tree/nebula buttons, pointer drag, wheel, touch, photo upload, music and fullscreen remain available. Photos are rendered locally and are never uploaded. Ambient music is synthesized in the browser with Web Audio.
+Then visit the local URL Vite prints. For a fresh production build run `npm run build`; publish the contents of `dist/`. A secure context (HTTPS or localhost) is required for camera permission. Camera access is opt in. If declined, tree/nebula buttons, pointer drag, wheel, touch, photo upload, music and fullscreen remain available. Photos are rendered locally and are never uploaded. An original, upbeat Christmas bell tune is synthesized in the browser with Web Audio.
 
 ## Controls
 
@@ -22,7 +22,7 @@ Then visit the local URL Vite prints. For a fresh production build run `npm run 
 
 ## Dependencies and attribution
 
-The site code, shader, visual design, and synthesized ambient tones in this repository were written for Pink Christmas 2026. No source code, images, or music were copied from the repositories reviewed during research. The four references were: timotechnology/christmas-tree (GPL-3.0), fundbay/christmas-tree (no license shown in the repository page), dongkui555/christmas-tree (no license shown), and HairuFan/interactive-xmas-tree (MIT). Their repositories informed feature research only.
+The site code, shader, visual design, and synthesized Christmas bell tune in this repository were written for Pink Christmas 2026. No source code, images, or music were copied from the repositories reviewed during research. The four references were: timotechnology/christmas-tree (GPL-3.0), fundbay/christmas-tree (no license shown in the repository page), dongkui555/christmas-tree (no license shown), and HairuFan/interactive-xmas-tree (MIT). Their repositories informed feature research only.
 
 Runtime libraries are loaded from jsDelivr: Three.js 0.170.0 and MediaPipe Tasks Vision 0.10.18 (only after camera opt-in). MediaPipe's hand landmark model is downloaded from Google's MediaPipe model hosting when gesture mode is enabled. These third party runtime dependencies remain remote; network access is required for rendering the 3D scene and for gesture mode. Refer to the corresponding upstream license files: [Three.js MIT](https://github.com/mrdoob/three.js/blob/dev/LICENSE), [MediaPipe Apache-2.0](https://github.com/google/mediapipe/blob/master/LICENSE).
 
