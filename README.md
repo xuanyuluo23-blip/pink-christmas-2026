@@ -19,6 +19,7 @@ Then visit the local URL Vite prints. For a fresh production build run `npm run 
 - Click the tree topper three times for the hidden heart.
 - Enable gesture starts the camera only after an explicit click. A closed fist gathers the tree; an open hand disperses it. Hand landmarks are processed on device.
 - Add a memory loads an image locally as a floating ornament.
+- The music button opens a Spotify player at the screen edge. Press the music button or − to tuck the player away while it plays; press × to stop and close it.
 
 ## Dependencies and attribution
 
